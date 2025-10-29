@@ -139,3 +139,74 @@ a.secondary {
     --button-secondary-border: #1a1a1a;
   }
 }
+
+/* NOVO: Seção do Gráfico */
+.secaoGrafico {
+  margin-bottom: 40px;
+  background-color: #fdfdfd;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+.graficoContainer {
+  position: relative;
+  height: 400px; /* Ajuste a altura conforme necessário */
+  width: 100%;
+}
+
+/* ... (secaoAlertas, gridAlertas, semAlertas) ... */
+
+.alertaCard {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  background-color: #fff;
+  border-left-width: 5px;
+  display: flex; /* NOVO: Para organizar o conteúdo */
+  flex-direction: column; /* NOVO: Organiza em coluna */
+}
+
+.tipoAlerta {
+  font-size: 0.9rem;
+  font-weight: bold;
+  font-style: italic;
+  color: #555;
+  margin: 5px 0;
+}
+
+/* ... (cardPendente, cardEmAndamento, cardResolvido) ... */
+
+.acoes {
+  margin-top: auto; /* NOVO: Empurra as ações para o final do card */
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* NOVO: Espaçamento entre os controles */
+}
+
+.acoes label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.acoes select {
+  width: 100%;
+}
+
+/* NOVO: Botão de Ação */
+.acaoButton {
+  background-color: #ff9800; /* Laranja */
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.acaoButton:hover {
+  background-color: #e68900;
+}

@@ -1,0 +1,13 @@
+.container {
+    max-width: 600px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form label {
+    font-weight: bold;
+    margin-top: 10px;
+  }

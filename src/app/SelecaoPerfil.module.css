@@ -1,0 +1,62 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh; /* Ocupa a tela inteira */
+    background-color: #f0f2f5;
+  }
+  
+  .card {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+  }
+  
+  .title {
+    font-size: 2rem;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    margin-bottom: 30px;
+  }
+  
+  .botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .botao {
+    padding: 18px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .botaoAdm {
+    background-color: #0070f3;
+    color: white;
+  }
+  .botaoAdm:hover {
+    background-color: #005bb5;
+  }
+  
+  .botaoFunc {
+    background-color: #f9f9f9;
+    color: #444;
+    border: 1px solid #ddd;
+  }
+  .botaoFunc:hover {
+    background-color: #eee;
+  }

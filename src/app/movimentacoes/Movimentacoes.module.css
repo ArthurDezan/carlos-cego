@@ -1,0 +1,47 @@
+.container {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+  }
+  
+  .form {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+  }
+  
+  .form h2 {
+    margin-top: 0;
+  }
+  
+  .historico {
+    grid-column: 2 / 3;
+  }
+  
+  .tabelaMov {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .tabelaMov th, .tabelaMov td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .tabelaMov th {
+    background-color: #f4f4f4;
+  }
+  
+  .entrada td {
+    background-color: #e8f5e9; /* Verde claro */
+    color: #1b5e20;
+  }
+  
+  .saida td {
+    background-color: #ffebee; /* Vermelho claro */
+    color: #c62828;
+  }

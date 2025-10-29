@@ -1,0 +1,110 @@
+.filtroInput {
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box; /* Garante que o padding não quebre o layout */
+    margin-bottom: 20px;
+  }
+  
+  .tabelaEstoque {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .tabelaEstoque th, .tabelaEstoque td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+  }
+  
+  .tabelaEstoque th {
+    background-color: #f9f9f9;
+    font-weight: bold;
+  }
+  
+  /* Estilo que destaca a ruptura (quantidade zero) */
+  .ruptura {
+    background-color: #ffebee;
+    font-weight: bold;
+    color: #c62828;
+  }
+
+  .atencao {
+    background-color: #fffde7;
+    color: #f57f17;
+  }
+
+  /* ... estilos .tabelaEstoque, .ruptura, .atencao ... */
+
+.headerEstoque {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .headerEstoque h1 {
+    margin: 0;
+  }
+  
+  .btnAdicionar {
+    background-color: #43a047; /* Verde */
+    color: white;
+    padding: 12px 18px;
+    font-size: 1rem;
+  }
+  .btnAdicionar:hover {
+    background-color: #2e7d32;
+  }
+  
+  .acoesTabela {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .btnEditar {
+    background-color: #fdd835; /* Amarelo */
+    color: #333;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .btnEditar:hover {
+    background-color: #fbc02d;
+  }
+  
+  .btnRemover {
+    background-color: #e53935; /* Vermelho */
+    color: white;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+  .btnRemover:hover {
+    background-color: #c62828;
+  }
+  
+  /* Estilos do Formulário */
+  .formProduto {
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    max-width: 600px;
+  }
+  
+  .formProduto label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  
+  .formBotoes {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btnCancelar {
+    background-color: #777;
+  }
+  .btnCancelar:hover {
+    background-color: #555;
+  }
